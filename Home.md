@@ -1,6 +1,9 @@
 # Description
 This project is a car rental system written in ASP.Net (C#) using the MVC architecture.
 
+# Aim
+Demonstrate a knowledge of MVC architecture.
+
 # Technologies
 * Entity Framework 6
 * Bootstrap 4
